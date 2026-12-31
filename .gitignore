@@ -1,0 +1,20 @@
+# Cargo / Rust
+/target
+**/*.rs.bk
+*.pdb
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS temporary files
+.DS_Store
+Thumbs.db
