@@ -1,4 +1,4 @@
-# [Illusion]
+# Illusion
 
 > 🚧 **Estado:** En desarrollo inicial (Fase 0 — Laboratorio y validación técnica).
 
